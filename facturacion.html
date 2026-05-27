@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Facturación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Informacion de empresa--->
+    <header id="infoEmpresa">
+        <img src="img/" alt="logoEmpresa">
+        <h2>Carlos Asociados</h2>
+        <span>Sucursal: calle primera y Av. segunda</span>
+    </header>
+
+    <!--Datos cliente--->
+    <section id="datosCliente">
+        <label>Cedula:</label>
+        <input type="text" name="Cedula" id="cedula">
+        <span id="mensajeCedula"></span>
+        <label>Cliente:</label>
+        <input type="text" name="Cliente" id="nombre">
+        <span id="mensajeNombre"></span>
+        <label>Telefono:</label>
+        <input type="text" name="Telefono" id="telefono">
+        <span id="mensajeTelefono"></span>
+        <label>Fecha:</label>
+        <input type="date" name="Fecha" id="fecha">
+        <span id="mensajeFecha"></span>
+        <br>
+        <button onclick="guardarDatosCliente()">Cargar Cliente</button>
+        <span id="estadoCliente"></span>
+    </section>
+
+    <!--Datos del producto--->
+    <section id="datosProducto">
+        <label>Nombre de producto:</label>
+        <input type="text" id="producto">
+        <label>Cantidad:</label>
+        <input type="text" id="cantidad">
+        <br>
+        <button>Ingresar Producto</button>
+        <br>
+        <!--Productos--->
+        <table>
+            <thead>
+                <tr>
+                    <th>Cantidad</th>
+                    <th>Producto</th>
+                    <th>PrecioUnitario</th>
+                    <th>PrecioTotal</th>
+                </tr>
+            </thead>
+            <tbody id="tablaProductos">
+
+                <!--Aqui va la tabla de los productos--->
+
+            </tbody>
+            
+        </table>
+    </section>
+
+    <!--Info de equipo de desarrollo--->
+    <footer id="piePagina">
+        <h2>Desarollado por DualC Developers</h2>
+    </footer>
+
+    <script src="Javascript/facturacion.js"></script>
+    <script src="Javascript/utilitarios.js"></script>
+</body>
+</html>
