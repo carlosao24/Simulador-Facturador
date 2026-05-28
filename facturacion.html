@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Simulador de Facturación</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <!--Informacion de empresa--->
     <header id="infoEmpresa">
@@ -35,29 +37,39 @@
 
     <!--Datos del producto--->
     <section id="datosProducto">
-        <label>Nombre de producto:</label>
-        <input type="text" id="producto">
-        <label>Cantidad:</label>
-        <input type="text" id="cantidad">
+        <h2>Servicios</h2>
+        <span>tramitesAduana</span>
         <br>
-        <button>Ingresar Producto</button>
+        <span>corteDeGuia</span>
+        <br>
+        <span>reembolsoGastos</span>
+        <br>
+        <br>
+        <label>Nombre de servicio:</label>
+        <input type="text" id="servicio">
+        <span id="mensajeServicio"></span>
+        <label>Cantidad:</label>
+        <input type="number" id="cantidad">
+        <span id="mensajeCantidad"></span>
+        <br>
+        <button onclick="agregarServicio()">Ingresar Producto</button>
         <br>
         <!--Productos--->
         <table>
             <thead>
                 <tr>
                     <th>Cantidad</th>
-                    <th>Producto</th>
+                    <th>Descripcion</th>
                     <th>PrecioUnitario</th>
                     <th>PrecioTotal</th>
                 </tr>
             </thead>
-            <tbody id="tablaProductos">
+            <tbody id="tablaServicios">
 
                 <!--Aqui va la tabla de los productos--->
 
             </tbody>
-            
+
         </table>
     </section>
 
@@ -69,4 +81,5 @@
     <script src="Javascript/facturacion.js"></script>
     <script src="Javascript/utilitarios.js"></script>
 </body>
+
 </html>
